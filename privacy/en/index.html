@@ -31,11 +31,11 @@ a { color: #4f5bd5; }
 <main>
 <p class="lang"><a href="../">日本語</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: 2026-12-08</p>
+<p class="meta">Last updated: 2026-12-15</p>
 <p>PlusC ("the App") is a math learning app provided by an individual developer ("the Developer"). This policy explains what information the App handles and why.</p>
 <h2>1. Information We Collect</h2>
 <h3>Using the App without signing in</h3>
-<p>Study features and local (pass-and-play) battles require no account. In this case, all learning history, statistics, and achievements are stored <strong>only on your device</strong> and are never sent to the Developer's servers.</p>
+<p>Study features and local (pass-and-play) battles require no account. In this case, your learning history, statistics, and achievements are stored <strong>only on your device</strong> and are never sent to the Developer's servers. The anonymous usage data described below is sent whether or not you sign in (you can turn it off in Settings).</p>
 <h3>If you create an account (ranked battles &amp; friends)</h3>
 <p>Ranked online battles and the friends feature require an account via <strong>Sign in with Apple</strong>. We then collect and store:</p>
 <ul>
@@ -47,25 +47,35 @@ a { color: #4f5bd5; }
 </ul>
 <h3>Online battle connectivity</h3>
 <p>Real-time online battles use Apple's <strong>Game Center</strong>. Information handled by Game Center is governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>.</p>
+<h3>Anonymous usage data (version 1.1 and later)</h3>
+<p>To improve the App, we measure which features are used and where people stop using them, in a form that is not linked to any individual. We use TelemetryDeck (TelemetryDeck GmbH, Germany) for this.</p>
+<ul>
+<li><strong>What is sent</strong>: that the App was opened; that practice, a battle, Today's problem, or Integral Rush was started, finished, or left midway (for battles, whether before or during the match, and whether you quit, the connection dropped, or an error occurred); that the first-launch screens were completed; that you signed in with Apple; settings turned on or off, and that you changed your name (the name itself is not sent); that you shared Today's problem; the Today's problem number (the same for everyone that day); whether an answer was correct and roughly how long it took; whether you answered Today's problem the first time you opened it that day; the practice type and roughly how many problems you solved; the battle type, number of problems, level, and win or loss; the result of matchmaking (such as whether an opponent was found or you cancelled) and roughly how long you waited; per-battle counts (the number of problems shown, problems no one buzzed in on, and buzzer timeouts, and rough times to answer and to the first buzz); the date you first used the App and whether you also used it in the same month a year earlier; how many days you used the App, how many times you opened it, and session lengths (previous and average, in seconds); the App version and whether it came from the App Store or TestFlight; the device model, OS version, display and accessibility settings such as screen size, orientation, light or dark appearance, and text size; language, region, and time zone settings; and the date and time the data was sent</li>
+<li><strong>What is not sent</strong>: your name (display name), email address, user identifier, friend code, Apple ID, Game Center information, the content of your answers, location, or advertising identifier</li>
+<li><strong>Device identifier</strong>: TelemetryDeck's SDK creates an identifier for each installation on each device and converts it on the device into a form that cannot be reversed (a hash) before sending it. The Developer does not link it to your account or name (your name, email address, and user identifier are not sent). Reinstalling the App creates a new identifier. A random session number, regenerated each time the App starts, is also attached.</li>
+<li>The data is stored on servers in the EU and is used only to view aggregate statistics.</li>
+<li>You can stop sending it by turning off "Send anonymous usage data" in Settings. After you turn it off, nothing is sent.</li>
+</ul>
 <h2>2. How We Use Information</h2>
 <ul>
 <li>Matching ranked battles, computing ratings, and managing tiers and seasons</li>
 <li>Server-side verification of match results and anti-cheat protection</li>
 <li>Providing the friends feature</li>
 <li>Account management and deletion</li>
+<li>Improving the App (learning which features are used and where people stop, through anonymous aggregate statistics)</li>
 </ul>
 <h2>3. Information We Do NOT Collect</h2>
 <ul>
-<li>No location, contacts, photos, or browsing data</li>
+<li>No location, contacts, photos, or browsing data (the "region" in anonymous usage data is your device setting, not a location derived from your connection)</li>
 <li>No ads, no ad-related data collection, no sale or sharing of data, no tracking</li>
-<li>No third-party analytics SDKs</li>
+<li>Analytics uses only TelemetryDeck and is limited to aggregate data not linked to individuals. It is never used for tracking (following you across other companies' apps or websites)</li>
 </ul>
 <h2>4. Storage and Management</h2>
-<p>Collected information is stored and processed by <strong>Firebase</strong> (Google LLC). Battle and friend data is stored in Cloud Firestore (Tokyo region). Sign-in information (your email address and user identifier) is handled by Firebase Authentication and processed in the United States. Firebase's data handling is governed by <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. The Developer does not share collected information with third parties except as required by law.</p>
+<p>Collected information is stored and processed by <strong>Firebase</strong> (Google LLC). Battle and friend data is stored in Cloud Firestore (Tokyo region). Sign-in information (your email address and user identifier) is handled by Firebase Authentication and processed in the United States. Firebase's data handling is governed by <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. Anonymous usage data is stored and aggregated by <strong>TelemetryDeck</strong> (TelemetryDeck GmbH, Germany) on servers in the EU (<a href="https://telemetrydeck.com/privacy" rel="noopener">TelemetryDeck's Privacy Policy</a>). The Developer does not share collected information with third parties except as required by law (Firebase and TelemetryDeck are service providers that store and aggregate data on our behalf).</p>
 <h2>5. Deleting Your Data</h2>
-<p>You can delete your account and all associated server data (profile, match history, friend relationships, etc.) at any time from <strong>Settings → Account → Delete account</strong> in the App. On-device learning data is removed by deleting the App.</p>
+<p>You can delete your account and all associated server data (profile, match history, friend relationships, etc.) at any time from <strong>Settings → Account → Delete account</strong> in the App. On-device learning data is removed by deleting the App. Because anonymous usage data is not linked to any account or individual, it cannot be selected and deleted for a specific person. If you don't want to send it, turn off "Send anonymous usage data" in Settings.</p>
 <h2>6. Children</h2>
-<p>The App is a learning app suitable for a wide range of ages, including students. We collect only the minimal personal information listed above. Other users can see only your display name and, for your friends, whether you are online. While you wait for a ranked match, your rating and rank tier are read by other players' apps to find an opponent (they are not shown on screen).</p>
+<p>The App is a learning app suitable for a wide range of ages, including students. We collect only the minimal personal information listed above. Other users can see only your display name and, for your friends, whether you are online. While you wait for a ranked match, your rating and rank tier are read by other players' apps to find an opponent (they are not shown on screen). Anonymous usage data is the same regardless of age and contains no information that identifies an individual.</p>
 <h2>7. Changes to This Policy</h2>
 <p>Changes will be announced on this page.</p>
 <h2>8. Contact</h2>
