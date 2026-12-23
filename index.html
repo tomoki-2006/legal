@@ -3,34 +3,155 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Legal</title>
+<meta name="color-scheme" content="light dark">
+<title>PlusC — 積分の早押し対戦・全問詳解つきドリル</title>
+<meta name="description" content="積分、どこまで速く正確に解ける？厳選問題を1問ずつ、途中式まで読める詳解つきで。オンライン対戦ではレートと階級でライバルと競える。完全無料・広告なし。">
+<meta name="apple-itunes-app" content="app-id=6786722279">
+<link rel="canonical" href="https://plusc.app/">
+<link rel="alternate" hreflang="ja" href="https://plusc.app/">
+<link rel="alternate" hreflang="en" href="https://plusc.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://plusc.app/">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f4ed">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141311">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlusC">
+<meta property="og:title" content="PlusC — 積分の早押し対戦・全問詳解つきドリル">
+<meta property="og:description" content="積分、どこまで速く正確に解ける？厳選問題を1問ずつ、途中式まで読める詳解つきで。オンライン対戦ではレートと階級でライバルと競える。完全無料・広告なし。">
+<meta property="og:url" content="https://plusc.app/">
+<meta property="og:image" content="https://plusc.app/assets/og-ja.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="紙の地に墨の ∫ と題字 PlusC">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PlusC — 積分の早押し対戦・全問詳解つきドリル">
+<meta name="twitter:description" content="積分、どこまで速く正確に解ける？厳選問題を1問ずつ、途中式まで読める詳解つきで。オンライン対戦ではレートと階級でライバルと競える。完全無料・広告なし。">
+<meta name="twitter:image" content="https://plusc.app/assets/og-ja.png">
+<meta name="twitter:image:alt" content="紙の地に墨の ∫ と題字 PlusC">
 <style>
-:root { color-scheme: light dark; }
-body { margin: 0; padding: 0; background: #fafafa; color: #1c1c1e;
-  font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Helvetica Neue", sans-serif;
-  line-height: 1.75; -webkit-text-size-adjust: 100%; }
-main { max-width: 680px; margin: 0 auto; padding: 48px 20px 80px; }
-h1 { font-size: 1.6rem; margin: 0 0 4px; }
-h2 { font-size: 1.15rem; margin: 2.2em 0 0.6em; padding-top: 0.6em; border-top: 1px solid rgba(0,0,0,0.12); }
-h3 { font-size: 1rem; margin: 1.4em 0 0.4em; }
-p, li { font-size: 0.97rem; }
-ul { padding-left: 1.3em; }
-li { margin: 0.25em 0; }
-a { color: #4f5bd5; }
-.meta { color: #6e6e73; font-size: 0.9rem; margin-bottom: 2em; }
-.lang { font-size: 0.85rem; color: #6e6e73; margin-bottom: 1.5em; }
+:root { color-scheme: light dark;
+  --paper: #f7f4ed; --ink: #141311; --ink2: #1d1b18;
+  --bg: var(--paper); --fg: rgba(20,19,17,0.94); --fg2: rgba(20,19,17,0.66); --rule: rgba(20,19,17,0.16);
+  --mincho: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "YuMincho", ui-serif, serif;
+  --serif: ui-serif, "New York", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Helvetica Neue", sans-serif; }
 @media (prefers-color-scheme: dark) {
-  body { background: #0b0b0d; color: #f2f2f7; }
-  h2 { border-top-color: rgba(255,255,255,0.14); }
-  a { color: #8b93ff; }
-  .meta, .lang { color: #98989d; }
+  :root { --bg: var(--ink); --fg: rgba(247,244,237,0.94); --fg2: rgba(247,244,237,0.64); --rule: rgba(247,244,237,0.16); }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); line-height: 1.75; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.22em; text-decoration-color: var(--fg2); }
+a:hover { text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+:lang(ja) p, :lang(ja) li, :lang(ja) dd { word-break: auto-phrase; }
+
+.page { max-width: 560px; margin: 0 auto; padding: 0 28px; }
+.top { display: flex; justify-content: flex-end; padding: 18px 0 0; font-size: 0.875rem; }
+.top a { color: var(--fg2); text-decoration: none; padding: 12px 0 12px 12px; }
+.top a:hover { text-decoration: underline; }
+.hero { text-align: center; padding: 36px 0 56px; }
+.int { display: block; height: 200px; width: auto; margin: 0 auto; color: var(--fg); }
+.wordmark { margin: 40px 0 0; font-family: var(--serif); font-weight: 500; font-size: 2.75rem; line-height: 1.1; letter-spacing: 0.005em; }
+.sub { margin: 10px 0 0; font-family: var(--mincho); font-weight: 300; font-size: 0.94rem; letter-spacing: 0.5em;
+  padding-left: 0.5em; color: var(--fg2); }
+:lang(en) .sub { letter-spacing: 0.2em; padding-left: 0.2em; }
+.short { width: 40px; height: 0; margin: 24px auto 0; border: 0; border-top: 1px solid var(--rule); }
+.tagline { margin: 24px 0 0; font-family: var(--mincho); font-weight: 300; font-size: 1rem; letter-spacing: 0.2em; padding-left: 0.2em; }
+:lang(en) .tagline { letter-spacing: 0.06em; padding-left: 0.06em; }
+.store { margin: 36px 0 0; }
+.store a { display: inline-block; min-height: 44px; padding: 10px 2px; font-weight: 600; font-size: 1.0625rem;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.35em; }
+.store a::after { content: " →"; font-weight: 400; }
+.kicker { margin: 0; font-size: 0.75rem; font-weight: 400; letter-spacing: 0.12em; color: var(--fg2); }
+section { border-top: 1px solid var(--rule); padding: 28px 0 30px; }
+.big { margin: 6px 0 0; font-family: var(--mincho); font-weight: 600; font-size: 2.5rem; line-height: 1.25; }
+.big-line { margin: 4px 0 0; font-size: 0.875rem; color: var(--fg2); }
+.rows { list-style: none; margin: 18px 0 0; padding: 0; }
+.rows li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; padding: 14px 0; border-top: 1px solid var(--rule); }
+.rows .name { flex: 0 0 auto; font-family: var(--mincho); font-weight: 600; font-size: 1.125rem; min-width: 7.5em; }
+:lang(en) .rows .name { font-family: var(--serif); font-weight: 500; }
+.rows .line { flex: 1 1 12em; font-size: 0.9375rem; color: var(--fg2); }
+.rows li.lat .name { font-family: var(--serif); font-weight: 500; }
+figure { margin: 26px 0 0; }
+.chain { font-size: 1.25rem; margin: 0; overflow-x: auto; }  /* 字をとても大きくしたときは横に送れる */
+.chain math { display: block; text-align: left; margin: 0 0 0.7em; }
+.chain math + math { padding-left: 0.6em; }
+math { font-family: "Latin Modern Math", "STIX Two Math", "Cambria Math", math; }
+figcaption { margin-top: 12px; font-size: 0.75rem; letter-spacing: 0.08em; color: var(--fg2); }
+.promise p { margin: 0; font-family: var(--mincho); font-weight: 300; font-size: 1.0625rem; line-height: 1.9; }
+.promise .lead { margin-bottom: 1.9em; }
+.promise .why { margin-top: 1.6em; font-family: var(--sans); font-size: 0.9375rem; line-height: 1.8; color: var(--fg2); }
+.promise .why q { quotes: none; color: var(--fg); font-family: var(--mincho); font-weight: 300; }
+.colophon { display: grid; grid-template-columns: max-content 1fr; margin: 0; font-size: 0.8125rem; color: var(--fg2); }
+.colophon dt, .colophon dd { margin: 0; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+.colophon dt { padding-right: 24px; }
+footer { border-top: 1px solid var(--rule); padding: 18px 0 56px; }
+footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 22px; font-size: 0.875rem; }
+footer a { display: inline-block; padding: 10px 0; color: var(--fg2); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (min-width: 720px) {
+  .hero { padding: 72px 0 80px; }
+  .int { height: 260px; }
+  .wordmark { font-size: 3.25rem; }
 }
 </style>
 </head>
 <body>
+
+<div class="page">
+<nav class="top" aria-label="English"><a href="en/" hreflang="en" lang="en">English</a></nav>
+<header class="hero">
+<svg class="int" viewBox="0 0 887 2222" aria-hidden="true" focusable="false"><path fill="currentColor" d="M887 93C887 39 833 0 778 0C702 0 646 109 591 313C588 324 452 826 342 1480C316 1633 287 1800 254 1939C236 2012 190 2200 109 2200C73 2200 48 2177 48 2177C80 2175 97 2153 97 2128C97 2095 72 2079 49 2079C25 2079 0 2094 0 2129C0 2180 50 2222 111 2222C263 2222 320 1988 391 1698C468 1382 533 1063 587 742C624 529 661 329 695 200C707 151 741 22 780 22C811 22 836 41 840 45C807 47 790 69 790 94C790 127 815 143 838 143C862 143 887 128 887 93Z"/></svg>
+<h1 class="wordmark">PlusC<span class="vh"> — 積分の早押し対戦・全問詳解つきドリル</span></h1>
+<p class="sub">積分</p>
+<hr class="short">
+<p class="tagline">静かに、解く。</p>
+<p class="store"><a href="https://apps.apple.com/jp/app/plusc/id6786722279">App Store で入手</a></p>
+</header>
+</div>
+
+<div class="page">
 <main>
-<p class="lang"></p>
-<h1>Legal</h1><ul><li><a href="support/">サポート</a></li><li><a href="support/en/">Support (English)</a></li><li><a href="privacy/">プライバシーポリシー</a></li><li><a href="privacy/en/">Privacy Policy (English)</a></li></ul>
+<section aria-labelledby="h-battle">
+<h2 class="big" id="h-battle">対戦</h2>
+<p class="big-line">早押しで、競う。</p>
+<ul class="rows">
+<li><span class="name">となりで</span><span class="line"><span style="white-space:nowrap">1 台を、</span>ふたりで。</span></li>
+<li><span class="name">合言葉で</span><span class="line">同じ合言葉を入れた友だちと。</span></li>
+<li><span class="name">コンピュータと練習</span><span class="line">ひとりで試す。レートも戦績も動かない。</span></li>
+</ul>
+</section>
+<section aria-labelledby="h-solo">
+<h2 class="kicker" id="h-solo">ひとりで</h2>
+<ul class="rows">
+<li><span class="name">今日の一問</span><span class="line">毎日 <span style="white-space:nowrap">0 時（日本時間）、</span>全員に同じ一問。</span></li>
+<li class="lat"><span class="name">Integral Rush</span><span class="line"><span style="white-space:nowrap">60 秒で、</span>何問解けるか。</span></li>
+<li><span class="name">ひとりで練習</span><span class="line">基本・標準・有名問題の <span style="white-space:nowrap">3 段の</span>コース。</span></li>
+<li><span class="name">模範解答</span><span class="line">ひとりで練習と今日の一問に、<span style="white-space:nowrap">1 行ずつ</span>の途中式。</span></li>
+</ul>
+<figure>
+<div class="chain"><math display="block"><mrow><msubsup><mo>∫</mo><mrow><mo>−</mo><mfrac><mi>π</mi><mn>2</mn></mfrac></mrow><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup><mrow><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>sin</mi><mspace width="0.17em"/><mi>x</mi><mo>)</mo></mrow><mspace width="0.17em"/><mi>d</mi><mi>x</mi></mrow></math><math display="block"><mrow><mo>=</mo><mn>2</mn><msubsup><mo>∫</mo><mn>0</mn><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup><msup><mi>x</mi><mn>2</mn></msup><mspace width="0.17em"/><mi>d</mi><mi>x</mi></mrow></math><math display="block"><mrow><mo>=</mo><mn>2</mn><msubsup><mrow><mo>[</mo><mfrac><msup><mi>x</mi><mn>3</mn></msup><mn>3</mn></mfrac><mo>]</mo></mrow><mn>0</mn><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup></mrow></math><math display="block"><mrow><mo>=</mo><mfrac><msup><mi>π</mi><mn>3</mn></msup><mn>12</mn></mfrac></mrow></math></div>
+<figcaption>模範解答の一例</figcaption>
+</figure>
+</section>
+<section class="promise">
+<p class="lead">積分を学びたい、すべての人へ。</p>
+<p>ずっと無料。</p><p>広告は出さない。</p><p>追いかけない。</p>
+<p class="why"><q>「積分を学びたい全ての人に、最高の学習体験を、無料で届ける」</q><br>PlusC は、そのために作っています。お金を払う手段は、アプリのどこにもありません。</p>
+</section>
+<section aria-label="初版">
+<dl class="colophon"><dt>初版</dt><dd>2026 年 10 月 29 日　積分の日</dd></dl>
+</section>
 </main>
+<footer aria-label="このサイトについて">
+<ul><li><a href="privacy/">プライバシー</a></li><li><a href="support/">サポート</a></li><li><a href="licenses/">ライセンス</a></li><li><a href="en/" hreflang="en" lang="en">English</a></li></ul>
+</footer>
+</div>
 </body>
 </html>

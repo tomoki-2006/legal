@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Legal</title>
+<style>
+:root { color-scheme: light dark;
+  --paper: #f7f4ed; --ink: #141311; --ink2: #1d1b18;
+  --bg: var(--paper); --fg: rgba(20,19,17,0.94); --fg2: rgba(20,19,17,0.66); --rule: rgba(20,19,17,0.16);
+  --mincho: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "YuMincho", ui-serif, serif;
+  --serif: ui-serif, "New York", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Helvetica Neue", sans-serif; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: var(--ink); --fg: rgba(247,244,237,0.94); --fg2: rgba(247,244,237,0.64); --rule: rgba(247,244,237,0.16); }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); line-height: 1.75; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.22em; text-decoration-color: var(--fg2); }
+a:hover { text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+:lang(ja) p, :lang(ja) li, :lang(ja) dd { word-break: auto-phrase; }
+
+main { max-width: 680px; margin: 0 auto; padding: 32px 24px 80px; }
+.lang { margin: 0 0 40px; font-size: 0.875rem; color: var(--fg2); display: flex; gap: 20px; flex-wrap: wrap; }
+.lang a { text-decoration: none; }
+.lang a:hover { text-decoration: underline; }
+h1 { font-family: var(--mincho); font-weight: 600; font-size: 1.75rem; line-height: 1.4; margin: 0 0 6px; }
+h2 { font-family: var(--mincho); font-weight: 600; font-size: 1.2rem; line-height: 1.5;
+  margin: 2.4em 0 0.7em; padding-top: 1.2em; border-top: 1px solid var(--rule); }
+h3 { font-size: 1rem; font-weight: 600; margin: 1.6em 0 0.3em; }
+p, li { font-size: 0.97rem; }
+ul { padding-left: 1.2em; margin: 0.4em 0; }
+li { margin: 0.2em 0; }
+li::marker { color: var(--fg2); }
+.meta { color: var(--fg2); font-size: 0.875rem; margin-bottom: 2em; }
+.license { margin: 0.6em 0 1.6em; padding: 4px 0; border-bottom: 1px solid var(--rule); color: var(--fg2); }
+.license p { font-size: 0.8125rem; line-height: 1.65; margin: 0 0 0.9em; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+<p class="lang"><a href="../">PlusC</a></p>
+<h1>Legal</h1><ul><li><a href="../support/">サポート</a></li><li><a href="../support/en/">Support (English)</a></li><li><a href="../privacy/">プライバシーポリシー</a></li><li><a href="../privacy/en/">Privacy Policy (English)</a></li><li><a href="../licenses/">ライセンス</a></li><li><a href="../licenses/en/">Licenses (English)</a></li></ul>
+</main>
+</body>
+</html>

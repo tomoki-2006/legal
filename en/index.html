@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>PlusC — Ranked integral duels &amp; drills</title>
+<meta name="description" content="How fast and how accurately can you integrate? Curated problems with line-by-line worked solutions, then ranked 1v1 duels against real players. Free, no ads.">
+<meta name="apple-itunes-app" content="app-id=6786722279">
+<link rel="canonical" href="https://plusc.app/en/">
+<link rel="alternate" hreflang="ja" href="https://plusc.app/">
+<link rel="alternate" hreflang="en" href="https://plusc.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://plusc.app/">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f4ed">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141311">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlusC">
+<meta property="og:title" content="PlusC — Ranked integral duels &amp; drills">
+<meta property="og:description" content="How fast and how accurately can you integrate? Curated problems with line-by-line worked solutions, then ranked 1v1 duels against real players. Free, no ads.">
+<meta property="og:url" content="https://plusc.app/en/">
+<meta property="og:image" content="https://plusc.app/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An ink ∫ and the PlusC wordmark on paper">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PlusC — Ranked integral duels &amp; drills">
+<meta name="twitter:description" content="How fast and how accurately can you integrate? Curated problems with line-by-line worked solutions, then ranked 1v1 duels against real players. Free, no ads.">
+<meta name="twitter:image" content="https://plusc.app/assets/og-en.png">
+<meta name="twitter:image:alt" content="An ink ∫ and the PlusC wordmark on paper">
+<style>
+:root { color-scheme: light dark;
+  --paper: #f7f4ed; --ink: #141311; --ink2: #1d1b18;
+  --bg: var(--paper); --fg: rgba(20,19,17,0.94); --fg2: rgba(20,19,17,0.66); --rule: rgba(20,19,17,0.16);
+  --mincho: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "YuMincho", ui-serif, serif;
+  --serif: ui-serif, "New York", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Helvetica Neue", sans-serif; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: var(--ink); --fg: rgba(247,244,237,0.94); --fg2: rgba(247,244,237,0.64); --rule: rgba(247,244,237,0.16); }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); line-height: 1.75; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.22em; text-decoration-color: var(--fg2); }
+a:hover { text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+:lang(ja) p, :lang(ja) li, :lang(ja) dd { word-break: auto-phrase; }
+
+.page { max-width: 560px; margin: 0 auto; padding: 0 28px; }
+.top { display: flex; justify-content: flex-end; padding: 18px 0 0; font-size: 0.875rem; }
+.top a { color: var(--fg2); text-decoration: none; padding: 12px 0 12px 12px; }
+.top a:hover { text-decoration: underline; }
+.hero { text-align: center; padding: 36px 0 56px; }
+.int { display: block; height: 200px; width: auto; margin: 0 auto; color: var(--fg); }
+.wordmark { margin: 40px 0 0; font-family: var(--serif); font-weight: 500; font-size: 2.75rem; line-height: 1.1; letter-spacing: 0.005em; }
+.sub { margin: 10px 0 0; font-family: var(--mincho); font-weight: 300; font-size: 0.94rem; letter-spacing: 0.5em;
+  padding-left: 0.5em; color: var(--fg2); }
+:lang(en) .sub { letter-spacing: 0.2em; padding-left: 0.2em; }
+.short { width: 40px; height: 0; margin: 24px auto 0; border: 0; border-top: 1px solid var(--rule); }
+.tagline { margin: 24px 0 0; font-family: var(--mincho); font-weight: 300; font-size: 1rem; letter-spacing: 0.2em; padding-left: 0.2em; }
+:lang(en) .tagline { letter-spacing: 0.06em; padding-left: 0.06em; }
+.store { margin: 36px 0 0; }
+.store a { display: inline-block; min-height: 44px; padding: 10px 2px; font-weight: 600; font-size: 1.0625rem;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.35em; }
+.store a::after { content: " →"; font-weight: 400; }
+.kicker { margin: 0; font-size: 0.75rem; font-weight: 400; letter-spacing: 0.12em; color: var(--fg2); }
+section { border-top: 1px solid var(--rule); padding: 28px 0 30px; }
+.big { margin: 6px 0 0; font-family: var(--mincho); font-weight: 600; font-size: 2.5rem; line-height: 1.25; }
+.big-line { margin: 4px 0 0; font-size: 0.875rem; color: var(--fg2); }
+.rows { list-style: none; margin: 18px 0 0; padding: 0; }
+.rows li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; padding: 14px 0; border-top: 1px solid var(--rule); }
+.rows .name { flex: 0 0 auto; font-family: var(--mincho); font-weight: 600; font-size: 1.125rem; min-width: 7.5em; }
+:lang(en) .rows .name { font-family: var(--serif); font-weight: 500; }
+.rows .line { flex: 1 1 12em; font-size: 0.9375rem; color: var(--fg2); }
+.rows li.lat .name { font-family: var(--serif); font-weight: 500; }
+figure { margin: 26px 0 0; }
+.chain { font-size: 1.25rem; margin: 0; overflow-x: auto; }  /* 字をとても大きくしたときは横に送れる */
+.chain math { display: block; text-align: left; margin: 0 0 0.7em; }
+.chain math + math { padding-left: 0.6em; }
+math { font-family: "Latin Modern Math", "STIX Two Math", "Cambria Math", math; }
+figcaption { margin-top: 12px; font-size: 0.75rem; letter-spacing: 0.08em; color: var(--fg2); }
+.promise p { margin: 0; font-family: var(--mincho); font-weight: 300; font-size: 1.0625rem; line-height: 1.9; }
+.promise .lead { margin-bottom: 1.9em; }
+.promise .why { margin-top: 1.6em; font-family: var(--sans); font-size: 0.9375rem; line-height: 1.8; color: var(--fg2); }
+.promise .why q { quotes: none; color: var(--fg); font-family: var(--mincho); font-weight: 300; }
+.colophon { display: grid; grid-template-columns: max-content 1fr; margin: 0; font-size: 0.8125rem; color: var(--fg2); }
+.colophon dt, .colophon dd { margin: 0; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+.colophon dt { padding-right: 24px; }
+footer { border-top: 1px solid var(--rule); padding: 18px 0 56px; }
+footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 22px; font-size: 0.875rem; }
+footer a { display: inline-block; padding: 10px 0; color: var(--fg2); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (min-width: 720px) {
+  .hero { padding: 72px 0 80px; }
+  .int { height: 260px; }
+  .wordmark { font-size: 3.25rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="page">
+<nav class="top" aria-label="日本語"><a href="../" hreflang="ja" lang="ja">日本語</a></nav>
+<header class="hero">
+<svg class="int" viewBox="0 0 887 2222" aria-hidden="true" focusable="false"><path fill="currentColor" d="M887 93C887 39 833 0 778 0C702 0 646 109 591 313C588 324 452 826 342 1480C316 1633 287 1800 254 1939C236 2012 190 2200 109 2200C73 2200 48 2177 48 2177C80 2175 97 2153 97 2128C97 2095 72 2079 49 2079C25 2079 0 2094 0 2129C0 2180 50 2222 111 2222C263 2222 320 1988 391 1698C468 1382 533 1063 587 742C624 529 661 329 695 200C707 151 741 22 780 22C811 22 836 41 840 45C807 47 790 69 790 94C790 127 815 143 838 143C862 143 887 128 887 93Z"/></svg>
+<h1 class="wordmark">PlusC<span class="vh"> — Ranked integral duels &amp; drills</span></h1>
+<p class="sub">Integration</p>
+<hr class="short">
+<p class="tagline">Solve, quietly.</p>
+<p class="store"><a href="https://apps.apple.com/us/app/plusc/id6786722279">Get it on the App Store</a></p>
+</header>
+</div>
+
+<div class="page">
+<main>
+<section aria-labelledby="h-battle">
+<h2 class="big" id="h-battle">Battle</h2>
+<p class="big-line">Race to buzz in.</p>
+<ul class="rows">
+<li><span class="name">In person</span><span class="line">One device, two players.</span></li>
+<li><span class="name">With a passphrase</span><span class="line">Meet a friend who enters the same one.</span></li>
+<li><span class="name">Practice vs. computer</span><span class="line">Try a match on your own. No rating, no record.</span></li>
+</ul>
+</section>
+<section aria-labelledby="h-solo">
+<h2 class="kicker" id="h-solo">On your own</h2>
+<ul class="rows">
+<li><span class="name">Today’s problem</span><span class="line">One new integral at <span style="white-space:nowrap">0:00 Japan time</span>, the same for everyone.</span></li>
+<li><span class="name">Integral Rush</span><span class="line">How many can you solve in <span style="white-space:nowrap">60 seconds</span>?</span></li>
+<li><span class="name">Solo practice</span><span class="line">A course in three stages: Basics, Standard, and Classic problems.</span></li>
+<li><span class="name">Worked solutions</span><span class="line">Solo practice and Today’s problem, one line at a time.</span></li>
+</ul>
+<figure>
+<div class="chain"><math display="block"><mrow><msubsup><mo>∫</mo><mrow><mo>−</mo><mfrac><mi>π</mi><mn>2</mn></mfrac></mrow><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup><mrow><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>sin</mi><mspace width="0.17em"/><mi>x</mi><mo>)</mo></mrow><mspace width="0.17em"/><mi>d</mi><mi>x</mi></mrow></math><math display="block"><mrow><mo>=</mo><mn>2</mn><msubsup><mo>∫</mo><mn>0</mn><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup><msup><mi>x</mi><mn>2</mn></msup><mspace width="0.17em"/><mi>d</mi><mi>x</mi></mrow></math><math display="block"><mrow><mo>=</mo><mn>2</mn><msubsup><mrow><mo>[</mo><mfrac><msup><mi>x</mi><mn>3</mn></msup><mn>3</mn></mfrac><mo>]</mo></mrow><mn>0</mn><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup></mrow></math><math display="block"><mrow><mo>=</mo><mfrac><msup><mi>π</mi><mn>3</mn></msup><mn>12</mn></mfrac></mrow></math></div>
+<figcaption>A worked solution</figcaption>
+</figure>
+</section>
+<section class="promise">
+<p class="lead">For everyone who wants to learn integration.</p>
+<p>Free, always.</p><p>No ads.</p><p>No tracking.</p>
+<p class="why"><q>“The best way to learn integration, free for everyone who wants to learn it.”</q><br>That is why PlusC exists. There is no way to pay for anything in the app.</p>
+</section>
+<section aria-label="First edition">
+<dl class="colophon"><dt>First edition</dt><dd>October 29, 2026 · Integral Day</dd></dl>
+</section>
+</main>
+<footer aria-label="About this site">
+<ul><li><a href="../privacy/en/">Privacy</a></li><li><a href="../support/en/">Support</a></li><li><a href="../licenses/en/">Licenses</a></li><li><a href="../" hreflang="ja" lang="ja">日本語</a></li></ul>
+</footer>
+</div>
+</body>
+</html>
